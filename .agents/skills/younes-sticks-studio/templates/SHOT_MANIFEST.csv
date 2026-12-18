@@ -1,0 +1,2 @@
+shot_id,scene_id,duration_seconds,script_line_id,visual_goal,engine,character_reference,studio_reference,camera,action,voice_file,graphics_template,ai_service,license_checked,qc_status
+S01_SH01,S01,0,LINE001,,"Blender","","","","","","","",false,pending
