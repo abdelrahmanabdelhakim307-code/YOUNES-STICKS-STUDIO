@@ -1,27 +1,34 @@
-# Toolchain and Integration Policy
+# V7 Hybrid Toolchain
 
-| Tool | Role | Integration status rule |
+| Tool | Responsibility | Policy |
 |---|---|---|
-| Google Antigravity | Primary agent runtime | Main target for this skill |
-| VoiceStudio | Voice generation and audio workflow | Discover MCP/API capabilities at runtime |
-| Google Flow | Image/video generation | Use connected action if available; otherwise operator handoff |
-| Runway | Optional AI video generation and shot iteration | Optional; never assume subscription or credits |
-| Remotion | Deterministic motion graphics and template rendering | Build a local React/Remotion project |
-| B Studio | User's preferred final editor | Provide timeline, assets, captions, and edit decision list |
-| FFmpeg | Media inspection, conversion, muxing, draft assembly | Check installation and preserve sources |
-| Python | QC, file manifests, timing and helper scripts | Use local scripts |
-| n8n | Optional automation and publishing handoff | Add only after manual workflow is reliable |
+| Google Antigravity | Primary agent runtime/orchestrator | Main target; skill lives in .agents/skills |
+| Blender | Character rigging, camera, lighting, 2.5D depth, procedural scenes, compositing | Primary visual production engine; inspect local version/capabilities |
+| Remotion | Branded titles, captions, transitions, charts, repeatable layouts | Primary graphics engine |
+| VoiceStudio | Narration and audio workflow | Primary voice workspace; verify MCP/API and model license |
+| Python | Pipeline scripts, shot manifests, QC | Local automation |
+| FFmpeg | Media inspection, conversion, muxing, draft assembly | Preserve original media |
+| B Studio | Final editorial review and finishing | User's preferred editor |
+| Runway / Google Flow | Optional generative special-shot engines | Not required; use only when beneficial, authorized, affordable and commercially permitted |
+| n8n | Later workflow automation | Add after manual pipeline works |
 
-## Runtime discovery
-Before using an integration:
-1. Inspect the available Antigravity tools/MCP servers.
-2. Confirm the tool is connected and authorized.
-3. Read the exact schema and required arguments.
-4. Confirm the action is appropriate for the current stage.
-5. Report missing access clearly and offer a manual alternative.
+## HYBRID routing
+1. Existing approved asset? Use it.
+2. Repeatable title/graphic/data/caption? Remotion.
+3. Character movement, camera, parallax, lighting, compositing, controlled scene? Blender.
+4. Voice/narration? VoiceStudio.
+5. A shot requiring generative synthesis beyond practical procedural work? Consider an authorized AI video service; otherwise design a Blender/Remotion fallback.
+6. Assemble, inspect and convert? FFmpeg.
+7. Human editorial finishing? B Studio.
 
-## Commercial-use and cost
-For every paid or model-based service, record provider, model, plan, credit cost if known, commercial-use license, watermark/export limits, and date checked. Never infer commercial rights from an app being free or open source.
+## Integration discovery
+Inspect Antigravity MCP servers and installed local tools before acting. Use exact discovered names and schemas only. If integration is absent, deliver prompts/scripts/manual steps rather than pretending it ran.
 
-## Remotion project
-Use Remotion for repeatable graphics, not as a substitute for AI character animation. Start with a branded intro, lower third, chapter card, kinetic text, data card, caption style, and outro. Keep all copy, colors, and timing configurable.
+## Licensing and cost
+Record provider, model, plan, cost/credits, watermark/export limits, commercial-use license and date checked for external generative services and voice models. Open-source software does not automatically grant commercial rights to every model or asset.
+
+## Remotion
+Create reusable compositions for intro, lower third, chapter card, kinetic typography, data card, captions and outro. Keep text, colors, durations and aspect ratio configurable.
+
+## Blender
+Build a reusable scene template with camera rigs, lighting presets, depth layers and character placement. A 2D character can be animated with layered cutouts/2D rigging or 2.5D planes; do not promise a production-ready rig until separated source layers are available and tested.
