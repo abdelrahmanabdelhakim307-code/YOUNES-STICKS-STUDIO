@@ -1,27 +1,29 @@
-# YOUNES STICKS STUDIO — Project Master V7
+# YOUNES STICKS STUDIO — Project Master V7 HYBRID
 
 ## Mission
-Create a repeatable production system for YOUNES STICKS that turns an idea or supplied voice track into a coherent cinematic Host + Story episode while protecting the channel's recognizable visual identity.
+A repeatable production system that turns an idea or supplied voice track into a cinematic Host + Story episode, preserving Younes's identity and minimizing recurring cost.
 
 ## Locked decisions
-- Channel name: YOUNES STICKS.
-- Character: use the user's approved character sheet as the visual source of truth.
-- Format: Host + Story; studio introduction, transition into story world, interaction with events, return to studio.
-- Motion: cinematic camera language, depth, parallax, lighting, and motion graphics around a consistent 2D character.
-- Audio: VoiceStudio is the designated voice/audio workspace.
-- Primary agent environment: Google Antigravity.
-- Motion graphics: Remotion.
-- Optional generative video: Google Flow and Runway, subject to actual access and licensing.
-- Final editorial preference: B Studio.
-- Technical media utilities: FFmpeg and Python.
+- Channel: YOUNES STICKS.
+- Character: user-approved character sheet is the visual source of truth.
+- Format: Host + Story; studio opening, story-world experience, return to studio.
+- Motion: cinematic, preserving the approved 2D character design.
+- Audio: VoiceStudio.
+- Primary agent/runtime: Google Antigravity.
+- Production architecture: HYBRID — code/local tools first, generative AI only for shots that materially benefit.
+- Blender: primary controlled visual/animation/camera/compositing engine.
+- Remotion: branded motion graphics and reusable compositions.
+- FFmpeg/Python: media processing and automation.
+- B Studio: final editor.
+- Runway and Google Flow: optional, not required dependencies.
 
-## Visual anchors
-- Charcoal background: #181818.
-- Neon lime: #9ED928.
-- Support: white, black, medium gray, muted olive.
-- Keep approved YOUNES wordmark and crown treatment intact. Do not redraw the logo without approval.
+## Palette and logo
+- Charcoal #181818.
+- Neon lime #9ED928.
+- White, black, medium gray and muted olive support.
+- Preserve approved wordmark and crown; do not redesign without approval.
 
-## Episode format
+## Episode structure
 1. Cold open / hook.
 2. Studio host setup.
 3. Story-world transition.
@@ -29,12 +31,10 @@ Create a repeatable production system for YOUNES STICKS that turns an idea or su
 5. Twist or reveal.
 6. Return to studio / payoff / CTA.
 
-## Content promise
-Curiosity-led, funny, visual-first stories and explainers. Favor clear stakes, a strong first 5–15 seconds, visual variety, and an ending that rewards watching. Verify factual claims for educational or “what if” episodes.
-
 ## Production priorities
 1. Protect character and studio identity.
-2. Make each scene understandable without relying entirely on narration.
-3. Keep shots modular and replaceable.
-4. Keep paid services optional and clearly labeled.
+2. Prefer deterministic, reusable local production.
+3. Use AI generation selectively, with access/cost/license checks.
+4. Keep shots modular and replaceable.
 5. Preserve editable project files and source assets.
+6. Verify factual claims in educational/what-if episodes.
