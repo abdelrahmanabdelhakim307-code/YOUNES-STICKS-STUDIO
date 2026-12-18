@@ -1,0 +1,2 @@
+line_id,shot_id,text,voice_profile,engine,model,output_path,duration_seconds,take,status,license_checked
+LINE001,S01_SH01,,,,,,,,pending,false
